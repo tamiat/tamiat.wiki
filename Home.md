@@ -30,7 +30,7 @@ The decoupled nature of the CMS ("headless") allows improved user experiences, g
 ![Example of a created page](https://camo.githubusercontent.com/13e885a173c0a84a2e0c54490eb91750ef51c745/68747470733a2f2f692e696d6775722e636f6d2f3534766a7765792e6a7067)
 
 
-## Creators
+## Meet the Creators
 Tamiat CMS is made with <3 by [Mahmoud Nouman](https://github.com/mahnouman) and [contributors](https://github.com/tamiat/tamiat/graphs/contributors).   
 
 <br>
