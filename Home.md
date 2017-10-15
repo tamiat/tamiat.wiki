@@ -9,6 +9,13 @@
 ## What is Tamiat CMS?  
 Tamiat headless CMS is created for users to be able to administer textual, image or other content. The decoupled nature of the CMS ("headless") allows improved user experiences, gives developers the ability to implement their creativity and deliver faster, more responsive and better user experiences, and helps website owners secure their creations by allowing them to refresh the design without reapplying the whole CMS. The user can create new content items from your content types, add, save or release content. Learn more about [headless cms](https://pantheon.io/decoupled-cms).
 
+[Vue]: http://vuejs.org/
+[Firebase]: https://firebase.google.com/
+
+##Features
+-Front-end focused CMS
+-Powered by [Vue][] **2.0** & [Firebase]
+
 ## Why use it?
 It's easy to use and very efficient! The beautiful CMS allows front-end developers to break-free from their bounds and apply their creativity to their greatest potential to deliver fast, responsive and rich user experiences.
 
