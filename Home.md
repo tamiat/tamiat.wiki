@@ -9,6 +9,9 @@
 ## What is Tamiat CMS?  
 Tamiat headless CMS is created for users to be able to administer textual, image or other content. 
 
+[Vue]: http://vuejs.org/
+[Firebase]: https://firebase.google.com/
+
 ## Features
 
 -Front-end focused CMS
