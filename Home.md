@@ -14,9 +14,9 @@ Tamiat headless CMS is created for users to be able to administer textual, image
 
 ## Features
 
--Front-end focused CMS
+- Front-end focused CMS    
 
--Powered by [Vue][] **2.0** & [Firebase]
+- Powered by [Vue][] **2.0** & [Firebase]    <img width="5%" src="https://vuejs.org/images/logo.png"> <img width="5%" src="https://firebase.google.com/_static/images/firebase/touchicon-180.png">
 
 <br>
 
