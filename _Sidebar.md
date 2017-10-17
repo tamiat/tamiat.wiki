@@ -1,4 +1,4 @@
-- Home
+- [Home](https://github.com/tamiat/tamiat/wiki)
   - [What is Tamiat CMS?](https://github.com/tamiat/tamiat/wiki#what-is-tamiat-cms)
   - [Features](https://github.com/tamiat/tamiat/wiki#features)
   - [Meet the Creators](https://github.com/tamiat/tamiat/wiki#meet-the-creators)
