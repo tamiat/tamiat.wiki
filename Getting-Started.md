@@ -154,6 +154,6 @@ new Vue({
 | Tamiat/src/config.js | my-project/src/config.js | The firebase configuration file |
 
 
-  6. Once this is done, you can just follow the same instructions of the first option above starting from `step 2`.
+  6. Once this is done, you can just follow the same instructions of the first option above starting from [`step 2`](https://github.com/tamiat/tamiat/wiki/Getting-Started#making-tamiat-your-starting-point). 
 
   7. Enjoy! 
